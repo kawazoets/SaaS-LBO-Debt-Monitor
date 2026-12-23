@@ -26,4 +26,4 @@ The first case study will be Zendesk, inspired by Citrini Research's hypothetica
 
 ## Status
 
-Research has not started. The initial dataset is an empty template. No automated monitoring is enabled.
+Initial Zendesk research was recorded on 23 December 2026. Read the [Zendesk case study](research/zendesk.md) for findings and limitations. No automated monitoring is enabled.
