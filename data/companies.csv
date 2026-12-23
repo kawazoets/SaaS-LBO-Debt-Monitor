@@ -1,1 +1,2 @@
 company_id,company,saas_segment,acquisition_announced_date,acquisition_closed_date,buyers,transaction_value,currency,value_type,source_url,notes
+"zendesk","Zendesk, Inc.","Customer service / CX SaaS","2022-06-24","2022-11-22","Hellman & Friedman; Permira; GIC; ADIA subsidiary","10200000000","USD","Announced transaction value","https://www.permira.com/news-and-insights/announcements/consortium-led-by-hellman-friedman-and-permira-completes-acquisition-of-zendesk","Co-investors confirmed in announced transaction; see SEC proxy; not current enterprise value."
